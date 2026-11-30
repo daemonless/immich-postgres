@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T00:44:56Z",
+  "generated": "2026-11-30T00:40:05Z",
   "image": "immich-postgres",
   "tags": {
     "14-pkg-aarch64": {
       "app_version": "14.25",
       "arch": "aarch64",
-      "generated": "2026-11-27T00:42:48Z",
+      "generated": "2026-11-30T00:38:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -449,7 +449,7 @@
     "18-pkg-aarch64": {
       "app_version": "18.7",
       "arch": "aarch64",
-      "generated": "2026-11-27T00:42:52Z",
+      "generated": "2026-11-30T00:38:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -809,7 +809,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
