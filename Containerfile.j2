@@ -10,6 +10,13 @@ ARG VECTORCHORD_VERSION
 RUN pkg update && \
     mkdir -p /out/lib /out/ext && \
     if ! pkg rquery '%v' "postgresql${PG_VERSION}-vchord" >/dev/null 2>&1; then \
+        if command -v pkg-slim >/dev/null 2>&1; then \
+            pkg-slim disable && \
+            pkg install -fy \
+                "postgresql${PG_VERSION}-client" \
+                "postgresql${PG_VERSION}-server" \
+                gettext-runtime icu llvm19; \
+        fi && \
         pkg install -y \
             FreeBSD-bmake FreeBSD-clibs-dev FreeBSD-clang FreeBSD-clang-dev FreeBSD-toolchain \
             FreeBSD-libexecinfo FreeBSD-libexecinfo-dev FreeBSD-runtime-dev FreeBSD-utilities-dev \
