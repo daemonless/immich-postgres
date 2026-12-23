@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T22:40:20Z",
+  "generated": "2026-12-23T08:07:46Z",
   "image": "immich-postgres",
   "tags": {
     "14-pkg-amd64": {
       "app_version": "14.25",
       "arch": "amd64",
-      "generated": "2026-12-19T22:31:25Z",
+      "generated": "2026-12-23T07:59:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -317,7 +317,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -437,7 +437,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -465,7 +465,7 @@
     "18-pkg-amd64": {
       "app_version": "18.7",
       "arch": "amd64",
-      "generated": "2026-12-19T22:26:31Z",
+      "generated": "2026-12-23T07:54:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -719,7 +719,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -777,7 +777,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -905,7 +905,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -933,7 +933,7 @@
     "19-pkg-amd64": {
       "app_version": "19.0_1",
       "arch": "amd64",
-      "generated": "2026-12-19T22:39:34Z",
+      "generated": "2026-12-23T08:06:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1187,7 +1187,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1245,7 +1245,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1365,7 +1365,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
